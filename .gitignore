@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual environment
+venv/
+.env/
+
+# Azure / secrets
+.env
+*.env
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+
+# Data / local files
+data/
+uploads/
+*.pdf
+*.docx
+*.txt
+
+# Cache / temp
+*.cache
+*.tmp
