@@ -162,3 +162,19 @@ repeatable
 clearly defined
 
 ➡️ Don’t use an agent — use workflows / code instead
+
+
+
+create .gitignore first
+create README.md first
+then  -> 
+git init
+git add .
+git status
+git commit -m "first commit"
+
+Then go to git hub and create a public repo. copy the url and then run the below in the vs code terminal
+
+git remote add origin https://github.com/abhishek576799/multi-agent-rag-pipeline.git
+git branch -M main
+git push -u origin main
